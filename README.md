@@ -66,9 +66,9 @@ A full-stack e-commerce platform combining a React frontend with a Laravel backe
 
 - Java & Object-Oriented Programming
 - Backend Development with Spring Boot
-- Git, GitHub & CI/CD
+- CI/CD
 - Artificial Intelligence & Machine Learning
-- Building and integrating AI-powered applications
+- **AI & Developer Tools:** Claude Certified Architect Foundations, GitHub Copilot, and AI Practitioner.
 
 ---
 
