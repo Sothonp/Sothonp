@@ -35,10 +35,31 @@
 ---
 
 ## 🚀 Featured Projects
+## 🚀 Featured Projects
 
-- 🌡️ [Temperature Converter](https://github.com/Sothonp/Temp-Converter)
-- 🛒 [E-commerce Website](https://github.com/Sothonp/my-first-ecommerce-)
-- ☕ [Coffee Shop Website](https://github.com/Sothonp/Cafe-shop)
+### 💳 [KhmerPay – Digital Wallet](https://github.com/Sothonp/Digital-wallet-KhmerPay-)
+A digital wallet application built with **Laravel (PHP)**, exploring backend development and digital payment functionality.
+
+**Tech:** PHP · Laravel
+
+### 🛒 [ICT Tech – E-commerce Platform](https://github.com/SophearaGit/ict-tech)
+A full-stack e-commerce application built with **React.js and Laravel**, combining frontend development with backend services.
+
+**Tech:** React.js · Laravel · PHP
+
+### 🤖 [Student Major Recommendation – Machine Learning](https://github.com/Sothonp/Machine-Learning-Final-Project)
+A machine learning project that predicts suitable IT study tracks for students based on their interests and responses.
+
+**Tech:** Python · Machine Learning · Scikit-learn
+
+### 🌡️ [Temperature Converter](https://github.com/Sothonp/Temp-Converter)
+A simple application for converting temperatures between different units.
+
+### ☕ [Coffee Shop Website](https://github.com/Sothonp/Cafe-shop)
+A coffee shop website focused on clean UI design and frontend development.
+
+---
+
 
 ---
 
