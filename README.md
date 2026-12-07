@@ -35,31 +35,30 @@
 ---
 
 ## 🚀 Featured Projects
-## 🚀 Featured Projects
 
-### 💳 [KhmerPay – Digital Wallet](https://github.com/Sothonp/Digital-wallet-KhmerPay-)
-A digital wallet application built with **Laravel (PHP)**, exploring backend development and digital payment functionality.
+### 🎓 [Bondus – AI-Powered Learning Platform](https://github.com/Sothonp/Bondus)
+An AI-powered educational platform designed to make personalized learning more accessible for Cambodian students. Supports learning and exam preparation through intelligent study assistance.
 
-**Tech:** PHP · Laravel
-
-### 🛒 [ICT Tech – E-commerce Platform](https://github.com/SophearaGit/ict-tech)
-A full-stack e-commerce application built with **React.js and Laravel**, combining frontend development with backend services.
-
-**Tech:** React.js · Laravel · PHP
+**Tech Stack:** React.js · Tailwind CSS · Laravel · PHP · MySQL
 
 ### 🤖 [Student Major Recommendation – Machine Learning](https://github.com/Sothonp/Machine-Learning-Final-Project)
-A machine learning project that predicts suitable IT study tracks for students based on their interests and responses.
+A machine learning application that recommends suitable IT study tracks based on students' interests, preferences, and responses.
 
-**Tech:** Python · Machine Learning · Scikit-learn
+**Tech Stack:** Python · Scikit-learn · Machine Learning
+
+### 💳 [KhmerPay – Digital Wallet](https://github.com/Sothonp/Digital-wallet-KhmerPay-)
+A digital wallet application developed to explore backend development and financial technology.
+
+**Tech Stack:** PHP · Laravel
+
+### 🛒 [ICT Tech – E-commerce Platform](https://github.com/SophearaGit/ict-tech)
+A full-stack e-commerce platform combining a React frontend with a Laravel backend.
+
+**Tech Stack:** React.js · Laravel · PHP
 
 ### 🌡️ [Temperature Converter](https://github.com/Sothonp/Temp-Converter)
-A simple application for converting temperatures between different units.
 
 ### ☕ [Coffee Shop Website](https://github.com/Sothonp/Cafe-shop)
-A coffee shop website focused on clean UI design and frontend development.
-
----
-
 
 ---
 
